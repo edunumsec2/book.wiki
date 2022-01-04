@@ -1,6 +1,6 @@
 Note : il est suggéré de commencer par la lecture du wiki [fork](https://github.com/edunumsec2/book/blob/master/docs/wiki/fork.md)
 
-## Introduction
+# Introduction
 
 Les *clones* GitHub (du grec "klôn", qui signifie : jeune pousse) sont une fonctionnalité permettant de dupliquer un projet entier (appelé "repository", ou "repo" sur GitHub, que nous traduisons ici dépôt), le stocker n'importe où sur sa machine et le transformer à sa guise.
 
@@ -8,7 +8,7 @@ Très proches des *forks* les *clones* ont la particularité de ne pas nécessai
 
 En pratique, on utilise bien plus souvent un *clone* qu'un *fork* puisqu'il convient d'utiliser cette fonctionnalité dans tous les cas où on devrait copier tout ou une partie de la documentation d'un projet pour l'utiliser, ou simplement l'archiver sur notre propre machine. 
 
-## Cloner un dépôt
+# Cloner un dépôt
 
 Pour cloner un dépôt, il vous suffit de vous rendre sur la page d'accueil du dépôt et cliquer sur le bouton vert intitulé "code" dans l'angle en haut à droite du menu central affichant la structure de fichiers. 
 
