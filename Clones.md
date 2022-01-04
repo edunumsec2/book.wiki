@@ -1,5 +1,3 @@
-# Clones
-
 Note : il est suggéré de commencer par la lecture du wiki [fork](https://github.com/edunumsec2/book/blob/master/docs/wiki/fork.md)
 
 ## Introduction
