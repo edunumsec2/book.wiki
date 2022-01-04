@@ -3,7 +3,7 @@
 
 En guise d'introduction générale à l'utilisation de GitHub, il convient de rappeler quelques éléments essentiels. 
 
-## GitHub et le logiciel open-source
+# GitHub et le logiciel open-source
 
 GitHub est une entreprise offrant des services de stockage, de gestion et de versioning de fichiers adressés principalement aux développeurs. GitHub utilise le logiciel de gestion de versions décentralisé Git, publié en 2005 par Linus Torvalds. 
 
@@ -15,7 +15,7 @@ Plus précisément, c'est ici que les logiciels open-source se construisent. Et 
 
 Mais pour un projet tel que le nôtre, il nous a semblé évident que les fichiers sources devaient être accessibles et modifiables par la communauté d'enseignant.es qui joindraient leurs forces aux nôtres. 
 
-## Tout est réversible
+# Tout est réversible
 
 Une des particularités du fonctionnement d'un git, dont GitHub n'est qu'une instance, est d'enregistrer l'historique entier des modifications effectuées sur les fichiers présents dans un dossier précis. 
 
@@ -23,17 +23,17 @@ Pour des raisons qu'il ne convient pas encore d'évoquer ici, il est presque imp
 
 Il est important d'insister là-dessus. De par la nature collaborative du projet ci-contre, de multiples intervenants manipulent, modifient, annotent et commentent un objet commun via ce dépôt GitHub. Or, grâce à cette possibilité offerte par les gits de retrouver les versions précédentes des fichiers, on ne peut pas "casser" quelque chose en intervenant dessus. 
 
-## Attention aux tailles des fichiers
+# Attention aux tailles des fichiers
 
 Un corollaire de ce qui précède est que les fichiers laissent des traces. Veillez à privilégier des fichiers de poids minimes, éviter les fichiers vidéos, les fichiers audios trop volumineux, et ainsi de suite. 
 
-## N'ayez pas peur de participer
+# N'ayez pas peur de participer
 
 Ce projet vit grâce à la participation de la communauté qui l'entoure. Nous vivons une époque intéressante où les technologies de l'information et de la communication permettent de collaborer sur des tâches de façon efficace, démocratique, distribuée. Il serait dommage de ne pas exploiter le potentiel de ces outils simplement par crainte de faire faux. 
 
 Toute contribution est bonne à prendre. Tout commentaire nous intéresse. Toute suggestion permet d'améliorer la qualité du projet. N'hésitez pas. 
 
-## Bonne lecture
+# Bonne lecture
 
 Dans les autres documents de ce Wiki vous trouverez tout ce dont vous avez besoin pour comprendre les interactions élémentaires qui s'offrent à vous via l'interface GitHub. 
 
