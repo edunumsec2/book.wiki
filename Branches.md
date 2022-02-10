@@ -1,5 +1,3 @@
-# Branches
-
 ## Introduction
 
 Une branche est un duplicata des fichiers sources à un moment donné, qui permet de travailler sur l'un ou l'autre aspect des sources sans affecter la version "principale" (appelée ici "master", aussi appelée parfois "main"). 
