@@ -8,7 +8,7 @@ Dans l'optique de mettre en ligne votre version des ressources, nous vous propos
 - Ajouter un dossier .nojekyll
 - Utiliser les paramètres adéquats dans la commande `sphinx-build` 
 - Configurer GitHub Pages
-- Se rendre sur la page https://<username>.github.io/<reponame>/
+- Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
 
 
 ### Forker les ressources
@@ -63,7 +63,7 @@ Et ici, vous vous assurez que la "source" pour GitHub Pages corresponde bien au 
 
 ⚠️ Faites attention au choix des branches dans tout ce processus. En effet, GitHub Pages est sensible à la branche sélectionnée dans tout le processus décrit plus haut. Si vous avez créé votre dossier "docs" sur le master, mais que vous avez lancé la commande `sphinx-build` sans faire exprès depuis une autre branche, le tutoriel décrit ici ne fonctionnera pas. Quand on travaille avec GitHub sur la plateforme en ligne, il arrive souvent qu'en rafraîchissant la page, la branche sélectionnée se remette par défaut sur le "master" (ou "main"). 
 
-### Se rendre sur la page https://<username>.github.io/<reponame>/
+### Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
 
-Si vous avez effectué correctement la marche à suivre, après quelques minutes, le résultat sera visible à l'adresse https://<username>.github.io/<reponame>/ où <username> et <reponame> correspondent à votre nom d'utilisateur GitHub et <reponame> le nom de votre dépôt. Comme on pouvait s'y attendre. 
+Si vous avez effectué correctement la marche à suivre, après quelques minutes, le résultat sera visible à l'adresse https://\<username\>.github.io/\<reponame\>/ où <username> et <reponame> correspondent à votre nom d'utilisateur GitHub et <reponame> le nom de votre dépôt. Comme on pouvait s'y attendre. 
   
