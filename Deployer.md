@@ -1,6 +1,6 @@
 # Introduction
 
-Dans l'optique de mettre en ligne votre version des ressources, nous vous proposons d'utiliser la solution offerte par [GitHub Pages](https://pages.github.com/). Dans les grandes lignes GitHub Pages est une solution offerte par la plateforme éponyme pour mettre en ligne le contenu d'un dépôt sous la forme d'un site web (attention : le dépôt doit être ["public"](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)). 
+Si vous souhaitez mettre en ligne votre propre version des ressource, nous vous proposons d'utiliser la solution offerte par [GitHub Pages](https://pages.github.com/). Dans les grandes lignes GitHub Pages est une solution offerte par la plateforme éponyme pour mettre en ligne le contenu d'un dépôt sous la forme d'un site web (attention : le dépôt doit être ["public"](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)). 
 
 ## Marche à suivre 
 
