@@ -1,23 +1,22 @@
 # Introduction
 
-Dans l'optique de mettre en ligne votre version des ressources, nous vous proposons d'utiliser la solution offerte par [GitHub Pages](https://pages.github.com/). Dans les grandes lignes GitHub Pages est une solution offerte par la plateforme éponyme pour mettre en ligne le contenu d'un *repo* sous la forme d'un site web (attention : le dépôt doit être ["public"](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)). 
+Dans l'optique de mettre en ligne votre version des ressources, nous vous proposons d'utiliser la solution offerte par [GitHub Pages](https://pages.github.com/). Dans les grandes lignes GitHub Pages est une solution offerte par la plateforme éponyme pour mettre en ligne le contenu d'un dépôt sous la forme d'un site web (attention : le dépôt doit être ["public"](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)). 
 
 ## Marche à suivre 
 
-- Forker les ressources
-- Ajouter un dossier .nojekyll
-- Utiliser les paramètres adéquats dans la commande `sphinx-build` 
-- Configurer GitHub Pages
-- Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
+1. Forker les ressources
+2. Ajouter un dossier .nojekyll
+3. Utiliser les paramètres adéquats dans la commande `sphinx-build` 
+4. Configurer GitHub Pages
+5. Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
 
+### 1. Forker les ressources
 
-### Forker les ressources
-
-Si vous souhaitez mettre en ligne votre version des ressources, il convient d'abord de [forker notre dépôt (https://github.com/edunumsec2/book/wiki/Fork). Pour rappel, un fork est un dépôt qui reste théoriquement lié au dépôt d'origine (vous pouvez encore suivre les nouvelles mises à jour dans le dépôt d'origine), mais possède une indépendance totale quant à la réorganisation ou transformation des fichiers qu'il contient (si tant est que la license le permette). 
+Si vous souhaitez mettre en ligne votre version des ressources, par exemple pour la partager avec vos élèves, il convient d'abord de [forker notre dépôt (https://github.com/edunumsec2/book/wiki/Fork). Pour rappel, un fork est une copie d'un dépôt qui reste liée au dépôt d'origine ; cela signifie vous pouvez encore suivre les nouvelles mises à jour dans le dépôt d'origine et mettre à jour votre nouveau dépôt. Malgré cette liaison, le nouveau dépôt reste totalement indépendant quant à la réorganisation ou transformation des fichiers qu'il contient (si tant est que la license le permette). 
 
 À partir du moment où vous avez créé un fork de nos ressources, libre à vous d'en faire ce que vous voulez. 
 
-### Ajouter un dossier .nojekyll 
+### 2. Ajouter un dossier .nojekyll 
 
 [Jekyll](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll) est le générateur de sites statiques par défaut de GitHub Pages. Ce qui signifie que si vous suivez leur [marche à suivre](https://jekyllrb.com/docs/), vous pouvez très facilement construire un site web à partir de sources markdown etc., à partir de votre dépôt GitHub. 
 
@@ -31,7 +30,7 @@ Pour utiliser Sphinx avec GitHub Pages, il est nécessaire de créer un dossier 
 
 <img width="1280" alt="nojekyll_3" src="https://user-images.githubusercontent.com/67040832/166646218-e9bc73ca-5bd1-447d-93e1-5b4f950709e3.png">
 
-### Utiliser les paramètres adéquats dans la commande `sphinx-build` 
+### 3. Utiliser les paramètres adéquats dans la commande `sphinx-build` 
 
 La dernière étape, consiste à "transformer" vos sources markdown en pages html via la commande `sphinx-build`. Auparavant, il convient de construire correctement le fichier de configuration [conf.py](https://www.sphinx-doc.org/en/master/usage/configuration.html), tel que décrit dans la documentation d'utilisation de Sphinx. 
 
@@ -43,7 +42,7 @@ Par exemple, imaginons que vous ayez créé un dossier appelé "docs" à la raci
 
 Le paramétrage de votre commande `sphinx-build` sera le suivant `sphinx-build src docs`, où "src" correspond aux dossier dans lequel sont contenues les sources .md et "docs" correspond à l'endroit où sont stockés les fichiers résultants du build. 
 
-### Configurer GitHub Pages
+### 4. Configurer GitHub Pages
 
 La dernière étape consiste à configurer GitHub Pages dans votre dépôt. 
 
@@ -63,7 +62,7 @@ Et ici, vous vous assurez que la "source" pour GitHub Pages corresponde bien au 
 
 ⚠️ Faites attention au choix des branches dans tout ce processus. En effet, GitHub Pages est sensible à la branche sélectionnée dans tout le processus décrit plus haut. Si vous avez créé votre dossier "docs" sur le master, mais que vous avez lancé la commande `sphinx-build` sans faire exprès depuis une autre branche, le tutoriel décrit ici ne fonctionnera pas. Quand on travaille avec GitHub sur la plateforme en ligne, il arrive souvent qu'en rafraîchissant la page, la branche sélectionnée se remette par défaut sur le "master" (ou "main"). 
 
-### Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
+### 5. Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
 
 Si vous avez effectué correctement la marche à suivre, après quelques minutes, le résultat sera visible à l'adresse https://\<username\>.github.io/\<reponame\>/ où <username> et <reponame> correspondent à votre nom d'utilisateur GitHub et <reponame> le nom de votre dépôt. Comme on pouvait s'y attendre. 
   
