@@ -2,7 +2,7 @@
 
 Les *Issues* GitHub (de l'anglais "issue", qui signifie : problème) sont une fonctionnalité permettant de déclarer un problème rencontré lors de l'utilisation de la ressource en question, dans un projet donné. 
 
-Dans le projet qui nous concerne, la ressource est le site web, et tous les contenus qui lui sont liés. Une issue est donc, dans notre cas, un problème rencontré lors de l'utilisation du site web https://edunumsec2.ch. 
+Dans le projet qui nous concerne, la ressource est le site web, et tous les contenus qui lui sont liés. Une issue est donc, dans notre cas, un problème rencontré lors de l'utilisation du site web https://modulo-info.ch. 
 
 # Déclarer une issue
 
@@ -14,7 +14,7 @@ Quand on se situe dans le dépôt GitHub via un navigateur web, à l'adresse : h
 
 ## Depuis le site web modulo-info.ch
 
-Quand on se situe sur le site web https://edunumsec2.ch, on peut ouvrir une issue concernant un chapitre spécifique du cours directement depuis ce dernier. 
+Quand on se situe sur le site web https://apprendre.modulo-info.ch, on peut ouvrir une issue concernant un chapitre spécifique du cours directement depuis ce dernier. 
 
 ![img](https://github.com/edunumsec2/book/blob/master/docs/wiki/media/issue1.png)
 
