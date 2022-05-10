@@ -5,7 +5,7 @@ Si vous souhaitez mettre en ligne votre propre version des ressource, nous vous 
 ## Marche à suivre 
 
 1. Forker les ressources
-2. Ajouter un dossier .nojekyll
+2. Ajouter un fichier .nojekyll
 3. Utiliser les paramètres adéquats dans la commande `sphinx-build` 
 4. Configurer GitHub Pages
 5. Se rendre sur la page https://\<username\>.github.io/\<reponame\>/
