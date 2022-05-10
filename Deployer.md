@@ -16,7 +16,7 @@ Si vous souhaitez mettre en ligne votre version des ressources, par exemple pour
 
 À partir du moment où vous avez créé un fork de nos ressources, libre à vous d'en faire ce que vous voulez. 
 
-### 2. Ajouter un dossier .nojekyll 
+### 2. Ajouter un fichier .nojekyll 
 
 [Jekyll](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll) est le générateur de sites statiques par défaut de GitHub Pages. Ce qui signifie que si vous suivez leur [marche à suivre](https://jekyllrb.com/docs/), vous pouvez très facilement construire un site web à partir de sources markdown etc., à partir de votre dépôt GitHub. 
 
