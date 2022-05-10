@@ -22,7 +22,7 @@ Si vous souhaitez mettre en ligne votre version des ressources, par exemple pour
 
 Néanmoins, nous utilisons dans le cadre de ce projet un autre outil de génération de sites statiques, plus puissant, qui est [Sphinx](https://www.sphinx-doc.org/en/master/). La raison principale est la liberté d'action offerte par Sphinx pour la création d'extensions. 
 
-Pour utiliser Sphinx avec GitHub Pages, il est nécessaire de créer un dossier .nojekyll à l'endroit où seront déposées les pages au format .html résultant du build. Ce dossier informe GitHub Pages que la génération de site passera par une autre pipeline que celle offerte par Jekyll. 
+Pour utiliser Sphinx avec GitHub Pages, il est nécessaire de créer un fichier .nojekyll à l'endroit où seront déposées les pages au format HTML résultant du build. Ce dossier informe GitHub Pages que la génération de site passera par une autre pipeline que celle offerte par Jekyll. 
 
 <img width="1280" alt="nojekyll_1" src="https://user-images.githubusercontent.com/67040832/166646182-43956d56-b146-4f1d-8c72-44f3116a4538.png">
 
