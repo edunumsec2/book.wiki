@@ -37,6 +37,6 @@ Toute contribution est bonne à prendre. Tout commentaire nous intéresse. Toute
 
 Dans les autres documents de ce Wiki vous trouverez tout ce dont vous avez besoin pour comprendre les interactions élémentaires qui s'offrent à vous via l'interface GitHub. 
 
-Contactez-nous pour toute question urgente directement à l'adresse : nathalie.farenc@epfl.ch
+Contactez-nous pour toute question urgente directement à l'adresse : modulo-team@epfl.ch
 
 Si vous avez une suggestion ou un commentaire moins pressant, utilisez la rubrique "Q&A" des [Discussions](https://github.com/edunumsec2/book/discussions/categories/q-a). 
